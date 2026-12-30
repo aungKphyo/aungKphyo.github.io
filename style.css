@@ -227,8 +227,8 @@
   .project-links a.link-primary:hover{transform:translateY(-2px);color:#fff !important;background:#0d3a6b}
   [data-theme="dark"] .project-links a.link-primary{background:#0a2042;border:1px solid var(--sky);box-shadow:0 10px 24px rgba(0,0,0,.4)}
   [data-theme="dark"] .project-links a.link-primary:hover{background:#0d2c56;color:#fff !important}
-  .project-links a.link-live{background:#047857;color:#fff !important;box-shadow:0 10px 24px rgba(4,120,87,.35)}
-  .project-links a.link-live:hover{transform:translateY(-2px);color:#fff !important;background:#059669}
+  .project-links a.link-live{background:var(--sky);color:#0a2a4d !important;box-shadow:0 10px 24px rgba(99,186,255,.35)}
+  .project-links a.link-live:hover{transform:translateY(-2px);color:#0a2a4d !important;background:#8ecfff}
   .link-soft{background:var(--chip);color:var(--ink)}
   .link-soft:hover{transform:translateY(-2px);color:var(--ink)}
 
